@@ -1,0 +1,17 @@
+packages:
+  "framer-motion": "For premium scroll animations, staggered reveals, and sophisticated layout transitions"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility to safely merge Tailwind CSS classes without style conflicts"
+
+images:
+  - path: "artifacts/ai-healthcare/public/images/hero-abstract.png"
+    description: "Clean, modern abstract representation of artificial intelligence in healthcare. Soft glowing blue neural network lines subtly intersecting with a glowing double helix or medical cross on a bright pristine white background. High-key lighting, highly professional, 3D render style."
+    aspect_ratio: "16:9"
+  - path: "artifacts/ai-healthcare/public/images/future-medical.png"
+    description: "Futuristic medical clinic environment bathed in soft calm blue and teal light. Glowing holographic data interfaces showing vital signs. Very clean, premium hospital setting, shallow depth of field."
+    aspect_ratio: "16:9"
+
+notes:
+  - Static landing page, no API integration required.
+  - All content is hardcoded as per instructions.
+  - Using framer-motion for smooth entrance animations to give a premium feel.

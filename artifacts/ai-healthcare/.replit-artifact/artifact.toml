@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "AI in Health Care"
+version = "1.0.0"
+id = "artifacts/ai-healthcare"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+localPort = 25218
+name = "web"
+paths = ["/"]
+
+[services.development]
+run = "pnpm --filter @workspace/ai-healthcare run dev"
+
+[services.env]
+PORT = "25218"
+BASE_PATH = "/"
+
+[services.production]
+build = ["pnpm", "--filter", "@workspace/ai-healthcare", "run", "build"]
+publicDir = "artifacts/ai-healthcare/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
